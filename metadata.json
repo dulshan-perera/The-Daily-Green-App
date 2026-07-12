@@ -1,0 +1,6 @@
+{
+  "name": "Vegetable Shop E-Commerce",
+  "description": "A fully functional entry-level e-commerce platform for small-to-medium vegetable shops, featuring product browsing, advanced filtering, persistent shopping cart, visual checkout simulation, and an admin dashboard for inventory and order management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
