@@ -101,18 +101,6 @@ export const INITIAL_PRODUCTS: Product[] = [
     color: 'bg-red-50'
   },
   {
-    id: 'p8',
-    name: 'Purple-Skin Red Onions',
-    description: 'Plump, crispy red onions with a mild, sweet-spicy bite. Excellent raw in sandwiches or caramelized in pans.',
-    price: 199,
-    unit: 'kg',
-    category: 'Alliums & Brassicas',
-    image: 'https://images.unsplash.com/photo-1618512496248-a07fe83766a4?w=600&auto=format&fit=crop&q=80',
-    organic: false,
-    stock: 90,
-    color: 'bg-fuchsia-50'
-  },
-  {
     id: 'p9',
     name: 'Aromatic White Garlic',
     description: 'Heirloom garlic bulbs with powerful, rich essential oils. Elevates any culinary dish instantly.',
@@ -149,17 +137,4 @@ export const INITIAL_PRODUCTS: Product[] = [
     badge: 'Seasonal',
     color: 'bg-blue-50'
   },
-  {
-    id: 'p12',
-    name: 'Fragrant Fresh Cilantro',
-    description: 'Crisp green herbs with a bright, citrusy-pepper fragrance. Picked daily, perfect for fresh garnishes and salsas.',
-    price: 120,
-    unit: 'bunch',
-    category: 'Herbs & Extras',
-    image: 'https://images.unsplash.com/photo-1514944224746-6bba5b09e5c2?w=600&auto=format&fit=crop&q=80',
-    organic: true,
-    stock: 35,
-    badge: 'New',
-    color: 'bg-emerald-50'
-  }
 ];
