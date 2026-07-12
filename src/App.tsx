@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Search, Filter, HelpCircle, Check, Info, ShoppingBasket, Truck, ShieldCheck, Heart } from 'lucide-react';
 import { Product, CartItem, Order, Coupon } from './types';
-import { INITIAL_PRODUCTS, INITIAL_COUPONS, CATEGORIES } from './data';
+import { INITIAL_PRODUCTS, CATEGORIES } from './data';
 import { Header } from './components/Header';
 import { ProductCard } from './components/ProductCard';
 import { CartView } from './components/CartView';
@@ -92,25 +92,7 @@ export default function App() {
     }
   };
 
-  // --- 5. COUPON HANDLERS ---
-  const handleApplyCoupon = (code: string) => {
-    const coupon = INITIAL_COUPONS.find(c => c.code.toUpperCase() === code.toUpperCase());
-    if (!coupon) {
-      alert('Invalid Promo Code. Try entering "FRESH10", "VEGLOVE5" or "FREEVEG".');
-      return;
-    }
-
-    if (subtotal < coupon.minSpend) {
-      alert(`The promo code "${coupon.code}" requires a minimum spend of $${coupon.minSpend.toFixed(2)}. Add more fresh vegetables to activate!`);
-      return;
-    }
-
-    setAppliedCoupon(coupon);
-  };
-
-  const handleRemoveCoupon = () => {
-    setAppliedCoupon(null);
-  };
+ 
 
   // --- 6. CHECKOUT & INVENTORY EVENT HANDLERS ---
   const handlePlaceOrder = (details: {
@@ -448,11 +430,7 @@ export default function App() {
               /* Regular review cart basket view */
               <CartView
                 cart={cart}
-                appliedCoupon={appliedCoupon}
                 onUpdateQuantity={handleUpdateCartQuantity}
-                onApplyCoupon={handleApplyCoupon}
-                onRemoveCoupon={handleRemoveCoupon}
-                availableCoupons={INITIAL_COUPONS}
                 onProceedToCheckout={() => setShowCheckout(true)}
                 showCheckout={showCheckout}
                 subtotal={subtotal}
