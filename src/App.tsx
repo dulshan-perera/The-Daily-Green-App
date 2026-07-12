@@ -51,8 +51,8 @@ export default function App() {
   const subtotal = cart.reduce((acc, item) => acc + item.product.price * item.quantity, 0);
 
 
-  const isFreeDelivery = subtotal >= 30 || (appliedCoupon?.code === 'FREEVEG' && subtotal >= 20);
-  const deliveryFee = subtotal === 0 ? 0 : isFreeDelivery ? 0 : 3.99;
+  const isFreeDelivery = subtotal >= 3000;
+  const deliveryFee = subtotal === 0 ? 0 : isFreeDelivery ? 0 : 100;
 
   // Coupon Discount calculation
   let discount = 0;

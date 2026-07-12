@@ -45,12 +45,11 @@ export const CartView: React.FC<CartViewProps> = ({
     if (cart.length === 0) return null;
     
 
-    if (subtotal < 3000 && (!appliedCoupon || appliedCoupon.code !== 'FREEVEG')) {
+    if (subtotal < 3000) {
       const remaining = 3000 - subtotal;
       return {
         type: 'delivery',
         text: `Add just Rs.${remaining.toFixed(2)} more of fresh produce to qualify for FREE Delivery!`,
-        targetCode: 'FREEVEG'
       };
     }
 
